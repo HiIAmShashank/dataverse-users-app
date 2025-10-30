@@ -1,0 +1,27 @@
+{
+  "appId": "",
+  "appDisplayName": "Dataverse Users App",
+  "description": "A lightweight app to display system users from Dataverse",
+  "environmentId": "Default-eabbb3cc-9eba-4a57-b4cd-c8f6d0e0f667",
+  "buildPath": "./dist",
+  "buildEntryPoint": "index.html",
+  "logoPath": "Default",
+  "localAppUrl": "http://localhost:3000/",
+  "connectionReferences": {},
+  "databaseReferences": {
+    "default.cds": {
+      "state": "Configured",
+      "instanceUrl": "https://sguptadefault.crm11.dynamics.com/",
+      "webApiVersion": "v9.0",
+      "dataSources": {
+        "users": {
+          "entitySetName": "systemusers",
+          "logicalName": "systemuser",
+          "isHidden": false
+        }
+      },
+      "version": "v9.0",
+      "environmentVariableName": ""
+    }
+  }
+}
